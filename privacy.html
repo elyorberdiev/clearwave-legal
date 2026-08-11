@@ -14,7 +14,7 @@
   <h1>Privacy Policy</h1>
   <p class="meta">
     <strong>ClearWave — Speaker Cleaner</strong> (<code>com.clearwavesc.app</code>)<br>
-    Effective Date: <strong>August 9, 2026</strong> &nbsp;·&nbsp; Last Updated: <strong>August 9, 2026</strong>
+    Effective Date: <strong>August 9, 2026</strong> &nbsp;·&nbsp; Last Updated: <strong>August 11, 2026</strong>
   </p>
 </header>
 
@@ -49,6 +49,10 @@
   <li>Health, biometric, or financial account data</li>
   <li>Payment card numbers or billing addresses (see Section 5)</li>
 </ul>
+<div class="warning">
+  <p><strong>A note on the microphone declaration.</strong> If you inspect the app, you will find that it declares a microphone usage description. Apple requires that declaration whenever any code inside the app bundle references audio-input APIs — and the third-party audio engine ClearWave uses for sound playback includes such references, even though ClearWave never calls them.</p>
+  <p>In practice this means iOS will never ask you for microphone permission, because the App never requests it. <strong>No audio is ever recorded, analysed, or transmitted.</strong></p>
+</div>
 
 <h2>3. Information Collected Automatically</h2>
 
