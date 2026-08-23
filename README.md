@@ -1,6 +1,6 @@
 # ClearWave — Legal
 
-Privacy Policy and Terms of Use for **ClearWave — Speaker Cleaner** (`com.clearwavesc.app`), published by Fazogirapps.
+Privacy Policy, Terms of Use and Support pages for **ClearWave — Speaker Cleaner** (`com.clearwavesc.app`), published by Fazogirapps.
 
 Served via GitHub Pages:
 
@@ -9,6 +9,7 @@ Served via GitHub Pages:
 | Landing page | https://elyorberdiev.github.io/clearwave-legal/ |
 | Privacy Policy | https://elyorberdiev.github.io/clearwave-legal/privacy.html |
 | Terms of Use | https://elyorberdiev.github.io/clearwave-legal/terms.html |
+| Support | https://elyorberdiev.github.io/clearwave-legal/support.html |
 
 These URLs are submitted to App Store Connect and the Google Play Console, and are linked from the app's Settings screen. **Do not rename these files** — changing a path breaks the links already registered with the stores.
 
