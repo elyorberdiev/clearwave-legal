@@ -26,7 +26,7 @@
     <li><strong>No ads and no data selling.</strong> We do not sell or share your data with advertisers or data brokers.</li>
     <li><strong>Anonymous usage analytics and crash reports only.</strong> We use Google Firebase Analytics to understand which features are used, and Firebase Crashlytics to learn when the App crashes, in a form that is not linked to your identity.</li>
     <li><strong>Your settings stay on your device.</strong> Preferences such as language and cleaning history are stored locally and are not uploaded to us.</li>
-    <li><strong>Tips are optional</strong> and processed entirely by Apple or Google. We never see your payment card details.</li>
+    <li><strong>ClearWave Pro is an optional one-time purchase</strong>, paid through Apple or Google. RevenueCat confirms it under an anonymous ID. We never see your payment card details.</li>
   </ul>
   <p style="margin-top:12px;margin-bottom:0;">This summary is provided for convenience. The full policy below is what governs.</p>
 </div>
@@ -83,9 +83,9 @@
     <tr><td>Feature explored</td><td>Which screen or tool was opened</td><td>To improve navigation</td></tr>
     <tr><td>Rating prompt requested</td><td>That the App asked Apple or Google to show their rating dialog (not whether you rated, or what)</td><td>To avoid asking too often</td></tr>
     <tr><td>Language changed</td><td>The language code selected (one of the nine languages the App supports)</td><td>To prioritise translation work</td></tr>
-    <tr><td>Tip sheet shown</td><td>That the optional support dialog was displayed</td><td>To avoid showing it too often</td></tr>
-    <tr><td>Tip option tapped</td><td>Which tip amount was tapped</td><td>To understand which options are relevant</td></tr>
-    <tr><td>Tip dismissed</td><td>That the dialog was closed without a tip</td><td>To reduce how frequently it appears</td></tr>
+    <tr><td>Pro screen shown</td><td>That the ClearWave Pro screen opened, and from where</td><td>To understand which tools people want</td></tr>
+    <tr><td>Pro screen action</td><td>Whether Buy, Restore or Close was tapped</td><td>To improve the Pro screen</td></tr>
+    <tr><td>Pro purchase result</td><td>Whether a purchase went through, was cancelled, is pending or failed (no payment details)</td><td>To find purchase problems</td></tr>
   </tbody>
 </table>
 </div>
@@ -98,6 +98,7 @@
   <li>Cleaning history and session counts shown inside the App</li>
   <li>Onboarding completion status</li>
   <li>Flags controlling how often optional dialogs appear</li>
+  <li>Whether this installation was in use before ClearWave Pro existed, and whether a tip was given in an earlier version (both keep features free for earlier users)</li>
 </ul>
 <p>This data is removed when you uninstall the App.</p>
 
@@ -123,8 +124,15 @@
 </ul>
 <p>We do <strong>not</strong> use your information for advertising, profiling, automated decision-making, or credit or eligibility scoring. We do not sell your information.</p>
 
-<h2>5. Tips and In-App Purchases</h2>
-<p>ClearWave is free to use. The App offers an entirely optional way to support development through small one-time tips (for example US$1, $2, $5, or $10). Tips are voluntary, unlock no features, and are never required.</p>
+<h2>5. ClearWave Pro and In-App Purchases</h2>
+<p>Speaker, Earphone, Microphone and Deep Clean cleaning are free, with no ads. <strong>ClearWave Pro</strong> is an optional one-time purchase (not a subscription) that adds Earpiece cleaning, Intensive cleaning, the tone generator and the sound test. Earlier versions offered optional tips instead; anyone who tipped has Pro on the installation they tipped from.</p>
+<p>To confirm a purchase and to restore it after a reinstall or on another device, the App uses <strong>RevenueCat</strong> (RevenueCat, Inc.), a purchase-validation service acting on our behalf. The App sends RevenueCat:</p>
+<ul>
+  <li>An anonymous app user ID that RevenueCat generates on your device — not linked to your name, email, or any account</li>
+  <li>The purchase receipt or token that Apple or Google issues, with the product, price, currency, and store country</li>
+  <li>The App version, platform, operating system version, and device language</li>
+</ul>
+<p>RevenueCat does not receive your name, email address, Apple ID, Google account, or payment card details, and does not collect your location. We use this information only to unlock Pro, to restore it, and to see aggregated sales figures.</p>
 <p>All payments are processed by <strong>Apple</strong> (App Store) or <strong>Google</strong> (Google Play) under their own terms and privacy policies. We <strong>never receive or store</strong>:</p>
 <ul>
   <li>Your payment card or bank details</li>
@@ -156,14 +164,20 @@
     <tr>
       <td>App Store &amp; In-App Purchase</td>
       <td>Apple Inc.</td>
-      <td>App distribution and tip payments (iOS)</td>
+      <td>App distribution and in-app payments (iOS)</td>
       <td><a href="https://www.apple.com/legal/privacy/" rel="noopener">apple.com/legal/privacy</a></td>
     </tr>
     <tr>
       <td>Google Play &amp; Play Billing</td>
       <td>Google LLC</td>
-      <td>App distribution and tip payments (Android)</td>
+      <td>App distribution and in-app payments (Android)</td>
       <td><a href="https://policies.google.com/privacy" rel="noopener">policies.google.com/privacy</a></td>
+    </tr>
+    <tr>
+      <td>RevenueCat</td>
+      <td>RevenueCat, Inc.</td>
+      <td>Confirming and restoring ClearWave Pro purchases</td>
+      <td><a href="https://www.revenuecat.com/privacy/" rel="noopener">revenuecat.com/privacy</a></td>
     </tr>
   </tbody>
 </table>
